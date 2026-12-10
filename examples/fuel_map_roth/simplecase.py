@@ -8,7 +8,7 @@ from pyrolib.fuelmap import FuelDatabase, FuelMap
 my_db = FuelDatabase()
 
 # load existing database
-my_db.load_fuel_database("Scott&Burgan")
+my_db.load_fuel_database("Scott&Burgan_metric")
 
 # create a FuelMap
 my_fuelmap = FuelMap(fuel_db=my_db,

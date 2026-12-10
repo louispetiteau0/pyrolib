@@ -3,4 +3,4 @@
 &NAM_FIREn LBLAZE = .T.,
            NREFINX = 5,
            NREFINY = 5,
-           CPROPAG_MODEL = 'SANTONI2011' /
+           CPROPAG_MODEL = 'BALBI_SANTONI2011' /
