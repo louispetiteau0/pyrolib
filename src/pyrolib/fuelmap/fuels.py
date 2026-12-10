@@ -587,14 +587,14 @@ class RothFuel(BaseFuel):
 
 
 _ROSMODEL_NB_PROPERTIES = {
-    "SANTONI2011": 22,
-    "ROTHERMEL": 19,
+    "BALBI_SANTONI2011": 22,
+    "ROTHERMEL_ANDREWS2018": 19,
 }
 
 
 _ROSMODEL_FUELCLASS_REGISTER = {
-    "SANTONI2011": type(BalbiFuel()).__name__,
-    "ROTHERMEL": type(RothFuel()).__name__,
+    "BALBI_SANTONI2011": type(BalbiFuel()).__name__,
+    "ROTHERMEL_ANDREWS2018": type(RothFuel()).__name__,
 }
 
 

@@ -208,8 +208,8 @@ def test_show_fuel_classes_lists_registered_classes(capsys):
     output = capsys.readouterr().out
     assert "BalbiFuel" in output
     assert "RothFuel" in output
-    assert "CPROPAG_MODEL = SANTONI2011" in output
-    assert "CPROPAG_MODEL = ROTHERMEL" in output
+    assert "CPROPAG_MODEL = BALBI_SANTONI2011" in output
+    assert "CPROPAG_MODEL = ROTHERMEL_ANDREWS2018" in output
 
 
 """FuelDatabase
